@@ -1,0 +1,8 @@
+Progressice Web Apps
+
+offline
+server side rendering
+
+単にホーム画面にwebpage遷移のアイコンを置くことと違って
+プッシュ通知とキャッシュ機能が使える
+インストールが不要
