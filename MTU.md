@@ -1,0 +1,2 @@
+Maximum Transmission Unit
+１回の転送（１フレーム）で送信できるデータの最大値を示す転送単位
