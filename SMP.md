@@ -1,0 +1,5 @@
+Symmetric MultiProcessing
+
+対称型マルチプロセッシング
+
+複数のCPUによって処理を分散させるマルチプロセッサの方式のひとつ
